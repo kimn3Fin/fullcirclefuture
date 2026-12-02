@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-02",
  "months": [
   {
    "month": "2026-11",
@@ -23173,8 +23173,8 @@
      "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=234",
      "observed": "2016-10-01",
      "platform": "AVIRIS-NG",
-     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMTAvMDEvYW5nMjAxNjEwMDF0MTg0NTUyLUUvYW5nMjAxNjEwMDF0MTg0NTUyLUVfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_113,h_114/fl_layer_apply,g_north_west,x_520,y_303/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-117.718621%2C33.708702%2C-117.686185%2C33.725565%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
-     "image_is_cluster_map": false,
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMTAvMDEvYW5nMjAxNjEwMDF0MTg0NTUyLUEvYW5nMjAxNjEwMDF0MTg0NTUyLUFfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_113,h_114/fl_layer_apply,g_north_west,x_325,y_410/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMTAvMDEvYW5nMjAxNjEwMDF0MTg0NTUyLUIvYW5nMjAxNjEwMDF0MTg0NTUyLUJfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_116,h_115/fl_layer_apply,g_north_west,x_711,y_202/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMTAvMDEvYW5nMjAxNjEwMDF0MTg0NTUyLUMvYW5nMjAxNjEwMDF0MTg0NTUyLUNfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_180,h_180/fl_layer_apply,g_north_west,x_580,y_192/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMTAvMDEvYW5nMjAxNjEwMDF0MTg0NTUyLUQvYW5nMjAxNjEwMDF0MTg0NTUyLURfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_115,h_115/fl_layer_apply,g_north_west,x_485,y_358/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMTAvMDEvYW5nMjAxNjEwMDF0MTg0NTUyLUUvYW5nMjAxNjEwMDF0MTg0NTUyLUVfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_113,h_114/fl_layer_apply,g_north_west,x_527,y_415/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_393,y_420/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_777,y_210/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_637,y_227/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_563,y_380/l_text:Arial_36_bold_stroke:E,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_634,y_419/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-117.718824%2C33.711314%2C-117.686388%2C33.728177%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
      "plume_count": 5,
      "largest_rate": 442.0,
      "plumes": [
@@ -23746,8 +23746,8 @@
      "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=383",
      "observed": "2016-09-30",
      "platform": "AVIRIS-NG",
-     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMDkvMzAvYW5nMjAxNjA5MzB0MjIzOTA1LUQvYW5nMjAxNjA5MzB0MjIzOTA1LURfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_118,h_118/fl_layer_apply,g_north_west,x_517,y_301/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-119.011400%2C34.395108%2C-118.978701%2C34.411971%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
-     "image_is_cluster_map": false,
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMDkvMzAvYW5nMjAxNjA5MzB0MjIzOTA1LUEvYW5nMjAxNjA5MzB0MjIzOTA1LUFfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_81,h_81/fl_layer_apply,g_north_west,x_470,y_296/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMDkvMzAvYW5nMjAxNjA5MzB0MjIzOTA1LUMvYW5nMjAxNjA5MzB0MjIzOTA1LUNfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_81,h_81/fl_layer_apply,g_north_west,x_470,y_296/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZi12MDAyLzIwMTYvMDkvMzAvYW5nMjAxNjA5MzB0MjIzOTA1LUQvYW5nMjAxNjA5MzB0MjIzOTA1LURfbDNhLXZpcy1jaDQtbWYtdjAwMl9wbHVtZS5wbmc=/c_scale,w_118,h_118/fl_layer_apply,g_north_west,x_565,y_306/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_514,y_288/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_600,y_281/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_599,y_338/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-119.012741%2C34.395220%2C-118.980042%2C34.412083%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
      "plume_count": 4,
      "largest_rate": 600.0,
      "plumes": [

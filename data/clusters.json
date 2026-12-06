@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-06",
  "months": [
+  {
+   "month": "2026-12",
+   "label": "December 2026",
+   "summary": {
+    "clusters": 1,
+    "plumes": 3,
+    "states": 1
+   },
+   "clusters": [
+    {
+     "scene": "tan20261105t183927c48s4001",
+     "landfill": "McCommas Bluff LF",
+     "state": "Texas",
+     "owner": "City of Dallas, TX",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2323",
+     "observed": "2026-11-05",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTgzOTI3YzQ4czQwMDEtQi90YW4yMDI2MTEwNXQxODM5MjdjNDhzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_605,h_600/fl_layer_apply,g_north_west,x_273,y_60/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.747645%2C32.670980%2C-96.676845%2C32.708221%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": false,
+     "plume_count": 3,
+     "largest_rate": 441.6,
+     "plumes": [
+      {
+       "id": "tan20261105t183927c48s4001-A",
+       "rate": 332.4,
+       "uncertainty": 134.5,
+       "published": "2026-12-05",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t183927c48s4001-A"
+      },
+      {
+       "id": "tan20261105t183927c48s4001-B",
+       "rate": 441.6,
+       "uncertainty": 124.5,
+       "published": "2026-12-05",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t183927c48s4001-B"
+      },
+      {
+       "id": "tan20261105t183927c48s4001-C",
+       "rate": 365.8,
+       "uncertainty": 154.2,
+       "published": "2026-12-05",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t183927c48s4001-C"
+      }
+     ]
+    }
+   ]
+  },
   {
    "month": "2026-11",
    "label": "November 2026",

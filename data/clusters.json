@@ -1,15 +1,51 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 1,
-    "plumes": 3,
-    "states": 1
+    "clusters": 2,
+    "plumes": 6,
+    "states": 2
    },
    "clusters": [
+    {
+     "scene": "tan20261107t202229c48s4001",
+     "landfill": "Altamont LF & Resource Recovery Facility",
+     "state": "California",
+     "owner": "WM",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=122",
+     "observed": "2026-11-07",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDcvdGFuMjAyNjExMDd0MjAyMjI5YzQ4czQwMDEtQS90YW4yMDI2MTEwN3QyMDIyMjljNDhzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDcvdGFuMjAyNjExMDd0MjAyMjI5YzQ4czQwMDEtQi90YW4yMDI2MTEwN3QyMDIyMjljNDhzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDcvdGFuMjAyNjExMDd0MjAyMjI5YzQ4czQwMDEtRC90YW4yMDI2MTEwN3QyMDIyMjljNDhzNDAwMS1EX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_769,y_277/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_839,y_275/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_708,y_276/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-121.854030%2C37.666981%2C-121.532200%2C37.826031%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 1500.2,
+     "plumes": [
+      {
+       "id": "tan20261107t202229c48s4001-A",
+       "rate": 389.4,
+       "uncertainty": 119.8,
+       "published": "2026-12-07",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261107t202229c48s4001-A"
+      },
+      {
+       "id": "tan20261107t202229c48s4001-B",
+       "rate": 1500.2,
+       "uncertainty": 489.7,
+       "published": "2026-12-07",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261107t202229c48s4001-B"
+      },
+      {
+       "id": "tan20261107t202229c48s4001-D",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-07",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261107t202229c48s4001-D"
+      }
+     ]
+    },
     {
      "scene": "tan20261105t183927c48s4001",
      "landfill": "McCommas Bluff LF",
@@ -18,8 +54,8 @@
      "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2323",
      "observed": "2026-11-05",
      "platform": "Tanager",
-     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTgzOTI3YzQ4czQwMDEtQi90YW4yMDI2MTEwNXQxODM5MjdjNDhzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_605,h_600/fl_layer_apply,g_north_west,x_273,y_60/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.747645%2C32.670980%2C-96.676845%2C32.708221%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
-     "image_is_cluster_map": false,
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTgzOTI3YzQ4czQwMDEtQS90YW4yMDI2MTEwNXQxODM5MjdjNDhzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_391,h_391/fl_layer_apply,g_north_west,x_387,y_127/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTgzOTI3YzQ4czQwMDEtQi90YW4yMDI2MTEwNXQxODM5MjdjNDhzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_397,h_394/fl_layer_apply,g_north_west,x_373,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTgzOTI3YzQ4czQwMDEtQy90YW4yMDI2MTEwNXQxODM5MjdjNDhzNDAwMS1DX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_394,h_394/fl_layer_apply,g_north_west,x_385,y_206/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_621,y_295/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_669,y_294/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_591,y_356/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.765764%2C32.657852%2C-96.657942%2C32.714569%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
      "plume_count": 3,
      "largest_rate": 441.6,
      "plumes": [

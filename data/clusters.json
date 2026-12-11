@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-11",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 2,
-    "plumes": 6,
-    "states": 2
+    "clusters": 3,
+    "plumes": 9,
+    "states": 3
    },
    "clusters": [
     {
@@ -79,6 +79,42 @@
        "uncertainty": 154.2,
        "published": "2026-12-05",
        "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t183927c48s4001-C"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261110t181901c86s4001",
+     "landfill": "Maple Hill LF Inc.",
+     "state": "Missouri",
+     "owner": "WM",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/MO?landfillId=1319",
+     "observed": "2026-11-10",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTgxOTAxYzg2czQwMDEtQS90YW4yMDI2MTExMHQxODE5MDFjODZzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTgxOTAxYzg2czQwMDEtQi90YW4yMDI2MTExMHQxODE5MDFjODZzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTgxOTAxYzg2czQwMDEtQy90YW4yMDI2MTExMHQxODE5MDFjODZzNDAwMS1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_676,y_338/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_632,y_307/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_724,y_311/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-92.587687%2C39.716382%2C-92.491701%2C39.762512%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 209.3,
+     "plumes": [
+      {
+       "id": "tan20261110t181901c86s4001-A",
+       "rate": 163.2,
+       "uncertainty": 94.0,
+       "published": "2026-12-10",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t181901c86s4001-A"
+      },
+      {
+       "id": "tan20261110t181901c86s4001-B",
+       "rate": 209.3,
+       "uncertainty": 127.4,
+       "published": "2026-12-10",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t181901c86s4001-B"
+      },
+      {
+       "id": "tan20261110t181901c86s4001-C",
+       "rate": 137.5,
+       "uncertainty": 82.6,
+       "published": "2026-12-10",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t181901c86s4001-C"
       }
      ]
     }

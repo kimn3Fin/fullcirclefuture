@@ -1,15 +1,58 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 3,
-    "plumes": 9,
+    "clusters": 4,
+    "plumes": 13,
     "states": 3
    },
    "clusters": [
+    {
+     "scene": "tan20261112t183257c24s4001",
+     "landfill": "Fort Bend Regional LF",
+     "state": "Texas",
+     "owner": "GFL Environmental",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2298",
+     "observed": "2026-11-12",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMTIvdGFuMjAyNjExMTJ0MTgzMjU3YzI0czQwMDEtQS90YW4yMDI2MTExMnQxODMyNTdjMjRzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMTIvdGFuMjAyNjExMTJ0MTgzMjU3YzI0czQwMDEtQi90YW4yMDI2MTExMnQxODMyNTdjMjRzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMTIvdGFuMjAyNjExMTJ0MTgzMjU3YzI0czQwMDEtQy90YW4yMDI2MTExMnQxODMyNTdjMjRzNDAwMS1DX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMTIvdGFuMjAyNjExMTJ0MTgzMjU3YzI0czQwMDEtRS90YW4yMDI2MTExMnQxODMyNTdjMjRzNDAwMS1FX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_476/fl_layer_apply,g_north_west,x_336,y_124/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_640,y_272/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_583,y_253/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_637,y_328/l_text:Arial_36_bold_stroke:E,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_715,y_256/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-95.762412%2C29.370476%2C-95.676195%2C29.417425%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 4,
+     "largest_rate": 2969.8,
+     "plumes": [
+      {
+       "id": "tan20261112t183257c24s4001-A",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-12",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261112t183257c24s4001-A"
+      },
+      {
+       "id": "tan20261112t183257c24s4001-B",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-12",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261112t183257c24s4001-B"
+      },
+      {
+       "id": "tan20261112t183257c24s4001-C",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-12",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261112t183257c24s4001-C"
+      },
+      {
+       "id": "tan20261112t183257c24s4001-E",
+       "rate": 2969.8,
+       "uncertainty": 464.9,
+       "published": "2026-12-12",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261112t183257c24s4001-E"
+      }
+     ]
+    },
     {
      "scene": "tan20261107t202229c48s4001",
      "landfill": "Altamont LF & Resource Recovery Facility",

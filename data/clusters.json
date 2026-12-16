@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-16",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 4,
-    "plumes": 13,
-    "states": 3
+    "clusters": 5,
+    "plumes": 15,
+    "states": 4
    },
    "clusters": [
     {
@@ -158,6 +158,35 @@
        "uncertainty": 82.6,
        "published": "2026-12-10",
        "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t181901c86s4001-C"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261115t175950c48s4001",
+     "landfill": "Middle Point LF",
+     "state": "Tennessee",
+     "owner": "Republic Services",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TN?landfillId=2189",
+     "observed": "2026-11-15",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMTUvdGFuMjAyNjExMTV0MTc1OTUwYzQ4czQwMDEtQS90YW4yMDI2MTExNXQxNzU5NTBjNDhzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNmLzIwMjYvMTEvMTUvdGFuMjAyNjExMTV0MTc1OTUwYzQ4czQwMDEtQi90YW4yMDI2MTExNXQxNzU5NTBjNDhzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2ZfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_594,y_237/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_657,y_201/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-86.415763%2C35.908031%2C-86.325373%2C35.953775%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 912.7,
+     "plumes": [
+      {
+       "id": "tan20261115t175950c48s4001-A",
+       "rate": 912.7,
+       "uncertainty": 145.5,
+       "published": "2026-12-15",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261115t175950c48s4001-A"
+      },
+      {
+       "id": "tan20261115t175950c48s4001-B",
+       "rate": 575.5,
+       "uncertainty": 137.7,
+       "published": "2026-12-15",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261115t175950c48s4001-B"
       }
      ]
     }

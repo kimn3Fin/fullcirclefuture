@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 5,
-    "plumes": 15,
-    "states": 4
+    "clusters": 22,
+    "plumes": 58,
+    "states": 8
    },
    "clusters": [
     {
@@ -54,6 +54,121 @@
      ]
     },
     {
+     "scene": "tan20261110t154356c48s4004",
+     "landfill": "Medley LF",
+     "state": "Florida",
+     "owner": "WM",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/FL?landfillId=520",
+     "observed": "2026-11-10",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtQy90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtRC90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1EX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtRS90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1FX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtRi90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1GX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_600,y_336/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_675,y_307/l_text:Arial_36_bold_stroke:E,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_756,y_320/l_text:Arial_36_bold_stroke:F,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_586,y_279/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-80.392564%2C25.837973%2C-80.311145%2C25.883764%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 4,
+     "largest_rate": 2726.7,
+     "plumes": [
+      {
+       "id": "tan20261110t154356c48s4004-C",
+       "rate": 2726.7,
+       "uncertainty": 249.9,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-C"
+      },
+      {
+       "id": "tan20261110t154356c48s4004-D",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-D"
+      },
+      {
+       "id": "tan20261110t154356c48s4004-E",
+       "rate": 1751.9,
+       "uncertainty": 215.4,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-E"
+      },
+      {
+       "id": "tan20261110t154356c48s4004-F",
+       "rate": 914.2,
+       "uncertainty": 196.2,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-F"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261105t184534c48s4004",
+     "landfill": "Newby Island SLF Phases I, II, & III",
+     "state": "California",
+     "owner": "Republic Services",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=307",
+     "observed": "2026-11-05",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTg0NTM0YzQ4czQwMDQtQi90YW4yMDI2MTEwNXQxODQ1MzRjNDhzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_477,h_480/fl_layer_apply,g_north_west,x_337,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTg0NTM0YzQ4czQwMDQtQy90YW4yMDI2MTEwNXQxODQ1MzRjNDhzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_477,h_480/fl_layer_apply,g_north_west,x_337,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMDUvdGFuMjAyNjExMDV0MTg0NTM0YzQ4czQwMDQtRS90YW4yMDI2MTEwNXQxODQ1MzRjNDhzNDAwNC1FX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_464,h_462/fl_layer_apply,g_north_west,x_342,y_138/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_495,y_379/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_581,y_365/l_text:Arial_36_bold_stroke:E,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_663,y_352/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-122.004856%2C37.428924%2C-121.853062%2C37.504224%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 2127.6,
+     "plumes": [
+      {
+       "id": "tan20261105t184534c48s4004-B",
+       "rate": 2127.6,
+       "uncertainty": 1269.4,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t184534c48s4004-B"
+      },
+      {
+       "id": "tan20261105t184534c48s4004-C",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t184534c48s4004-C"
+      },
+      {
+       "id": "tan20261105t184534c48s4004-E",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261105t184534c48s4004-E"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261111t165854c76s4004",
+     "landfill": "NTMWD 121 Regional Disposal Facility",
+     "state": "Texas",
+     "owner": "North Texas Municipal Water District",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2332",
+     "observed": "2026-11-11",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTEvdGFuMjAyNjExMTF0MTY1ODU0Yzc2czQwMDQtQS90YW4yMDI2MTExMXQxNjU4NTRjNzZzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_413,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTEvdGFuMjAyNjExMTF0MTY1ODU0Yzc2czQwMDQtSi90YW4yMDI2MTExMXQxNjU4NTRjNzZzNDAwNC1KX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_413,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTEvdGFuMjAyNjExMTF0MTY1ODU0Yzc2czQwMDQtTC90YW4yMDI2MTExMXQxNjU4NTRjNzZzNDAwNC1MX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_331,h_329/fl_layer_apply,g_north_west,x_259,y_156/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_524,y_302/l_text:Arial_36_bold_stroke:J,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_568,y_270/l_text:Arial_36_bold_stroke:L,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_430,y_266/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.575399%2C33.259204%2C-96.445250%2C33.327197%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 1797.2,
+     "plumes": [
+      {
+       "id": "tan20261111t165854c76s4004-A",
+       "rate": 1797.2,
+       "uncertainty": 229.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261111t165854c76s4004-A"
+      },
+      {
+       "id": "tan20261111t165854c76s4004-J",
+       "rate": 1672.6,
+       "uncertainty": 246.6,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261111t165854c76s4004-J"
+      },
+      {
+       "id": "tan20261111t165854c76s4004-L",
+       "rate": 294.1,
+       "uncertainty": 67.0,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261111t165854c76s4004-L"
+      }
+     ]
+    },
+    {
      "scene": "tan20261107t202229c48s4001",
      "landfill": "Altamont LF & Resource Recovery Facility",
      "state": "California",
@@ -86,6 +201,78 @@
        "uncertainty": null,
        "published": "2026-12-07",
        "portal": "https://data.carbonmapper.org/?plume_id=tan20261107t202229c48s4001-D"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261110t154356c48s4004",
+     "landfill": "South Dade Solid Waste Disposal Facility",
+     "state": "Florida",
+     "owner": "County of Miami-Dade, FL",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/FL?landfillId=540",
+     "observed": "2026-11-10",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtQS90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtQi90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTU0MzU2YzQ4czQwMDQtRy90YW4yMDI2MTExMHQxNTQzNTZjNDhzNDAwNC1HX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_689,y_365/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_694,y_291/l_text:Arial_36_bold_stroke:G,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_767,y_306/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-80.394244%2C25.518524%2C-80.312320%2C25.564723%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 1216.0,
+     "plumes": [
+      {
+       "id": "tan20261110t154356c48s4004-A",
+       "rate": 931.5,
+       "uncertainty": 216.9,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-A"
+      },
+      {
+       "id": "tan20261110t154356c48s4004-B",
+       "rate": 1216.0,
+       "uncertainty": 233.2,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-B"
+      },
+      {
+       "id": "tan20261110t154356c48s4004-G",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t154356c48s4004-G"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261027t181128c86s4004",
+     "landfill": "Sycamore SLF",
+     "state": "California",
+     "owner": "Republic Services",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=375",
+     "observed": "2026-10-27",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTgxMTI4Yzg2czQwMDQtQS90YW4yMDI2MTAyN3QxODExMjhjODZzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTgxMTI4Yzg2czQwMDQtQi90YW4yMDI2MTAyN3QxODExMjhjODZzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTgxMTI4Yzg2czQwMDQtQy90YW4yMDI2MTAyN3QxODExMjhjODZzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_595,y_418/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_647,y_403/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_636,y_355/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-117.075419%2C32.845276%2C-116.987477%2C32.891441%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 744.4,
+     "plumes": [
+      {
+       "id": "tan20261027t181128c86s4004-A",
+       "rate": 252.6,
+       "uncertainty": 71.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t181128c86s4004-A"
+      },
+      {
+       "id": "tan20261027t181128c86s4004-B",
+       "rate": 744.4,
+       "uncertainty": 193.9,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t181128c86s4004-B"
+      },
+      {
+       "id": "tan20261027t181128c86s4004-C",
+       "rate": 190.1,
+       "uncertainty": 57.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t181128c86s4004-C"
       }
      ]
     },
@@ -126,6 +313,114 @@
      ]
     },
     {
+     "scene": "tan20261008t182317c32s4004",
+     "landfill": "Frank R. Bowerman SLF",
+     "state": "California",
+     "owner": "County of Orange, CA",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=234",
+     "observed": "2026-10-08",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMDgvdGFuMjAyNjEwMDh0MTgyMzE3YzMyczQwMDQtQi90YW4yMDI2MTAwOHQxODIzMTdjMzJzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_412,h_408/fl_layer_apply,g_north_west,x_356,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMDgvdGFuMjAyNjEwMDh0MTgyMzE3YzMyczQwMDQtQy90YW4yMDI2MTAwOHQxODIzMTdjMzJzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_412,h_408/fl_layer_apply,g_north_west,x_356,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMDgvdGFuMjAyNjEwMDh0MTgyMzE3YzMyczQwMDQtRC90YW4yMDI2MTAwOHQxODIzMTdjMzJzNDAwNC1EX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_433,h_430/fl_layer_apply,g_north_west,x_363,y_170/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_519,y_265/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_606,y_281/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_671,y_259/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-117.745959%2C33.690746%2C-117.642388%2C33.744589%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 434.5,
+     "plumes": [
+      {
+       "id": "tan20261008t182317c32s4004-B",
+       "rate": 434.5,
+       "uncertainty": 191.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261008t182317c32s4004-B"
+      },
+      {
+       "id": "tan20261008t182317c32s4004-C",
+       "rate": 276.5,
+       "uncertainty": 134.2,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261008t182317c32s4004-C"
+      },
+      {
+       "id": "tan20261008t182317c32s4004-D",
+       "rate": 135.4,
+       "uncertainty": 84.3,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261008t182317c32s4004-D"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261027t181128c86s4004",
+     "landfill": "West Miramar SLF",
+     "state": "California",
+     "owner": "City of San Diego, CA",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=407",
+     "observed": "2026-10-27",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTgxMTI4Yzg2czQwMDQtRC90YW4yMDI2MTAyN3QxODExMjhjODZzNDAwNC1EX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_372,h_372/fl_layer_apply,g_north_west,x_375,y_153/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTgxMTI4Yzg2czQwMDQtRS90YW4yMDI2MTAyN3QxODExMjhjODZzNDAwNC1FX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTgxMTI4Yzg2czQwMDQtRi90YW4yMDI2MTAyN3QxODExMjhjODZzNDAwNC1GX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_480,h_480/fl_layer_apply,g_north_west,x_336,y_120/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_498,y_306/l_text:Arial_36_bold_stroke:E,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_555,y_296/l_text:Arial_36_bold_stroke:F,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_445,y_325/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-117.221932%2C32.818529%2C-117.088498%2C32.888586%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 424.4,
+     "plumes": [
+      {
+       "id": "tan20261027t181128c86s4004-D",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t181128c86s4004-D"
+      },
+      {
+       "id": "tan20261027t181128c86s4004-E",
+       "rate": 424.4,
+       "uncertainty": 183.3,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t181128c86s4004-E"
+      },
+      {
+       "id": "tan20261027t181128c86s4004-F",
+       "rate": 368.5,
+       "uncertainty": 123.6,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t181128c86s4004-F"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261019t170719c56s4004",
+     "landfill": "Skyline LF",
+     "state": "Texas",
+     "owner": "WM",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2348",
+     "observed": "2026-10-19",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTcwNzE5YzU2czQwMDQtQS90YW4yMDI2MTAxOXQxNzA3MTljNTZzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_481,h_480/fl_layer_apply,g_north_west,x_343,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTcwNzE5YzU2czQwMDQtQi90YW4yMDI2MTAxOXQxNzA3MTljNTZzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_481,h_480/fl_layer_apply,g_north_west,x_343,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTcwNzE5YzU2czQwMDQtQy90YW4yMDI2MTAxOXQxNzA3MTljNTZzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_481,h_480/fl_layer_apply,g_north_west,x_328,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_704,y_493/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_790,y_480/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_860,y_474/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.829102%2C32.516765%2C-96.569904%2C32.653265%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 3,
+     "largest_rate": 341.6,
+     "plumes": [
+      {
+       "id": "tan20261019t170719c56s4004-A",
+       "rate": 341.6,
+       "uncertainty": 50.9,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t170719c56s4004-A"
+      },
+      {
+       "id": "tan20261019t170719c56s4004-B",
+       "rate": 314.3,
+       "uncertainty": 71.7,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t170719c56s4004-B"
+      },
+      {
+       "id": "tan20261019t170719c56s4004-C",
+       "rate": 299.0,
+       "uncertainty": 162.6,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t170719c56s4004-C"
+      }
+     ]
+    },
+    {
      "scene": "tan20261110t181901c86s4001",
      "landfill": "Maple Hill LF Inc.",
      "state": "Missouri",
@@ -162,6 +457,93 @@
      ]
     },
     {
+     "scene": "tan20261112t164200c86s4004",
+     "landfill": "Coastal Plains RDF",
+     "state": "Texas",
+     "owner": "WM",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2285",
+     "observed": "2026-11-12",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTIvdGFuMjAyNjExMTJ0MTY0MjAwYzg2czQwMDQtQS90YW4yMDI2MTExMnQxNjQyMDBjODZzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_342,h_342/fl_layer_apply,g_north_west,x_440,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTIvdGFuMjAyNjExMTJ0MTY0MjAwYzg2czQwMDQtQi90YW4yMDI2MTExMnQxNjQyMDBjODZzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_466,h_466/fl_layer_apply,g_north_west,x_343,y_134/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_615,y_157/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_602,y_221/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-95.258844%2C29.375640%2C-95.137729%2C29.441583%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 3204.6,
+     "plumes": [
+      {
+       "id": "tan20261112t164200c86s4004-A",
+       "rate": 3204.6,
+       "uncertainty": 459.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261112t164200c86s4004-A"
+      },
+      {
+       "id": "tan20261112t164200c86s4004-B",
+       "rate": 2566.8,
+       "uncertainty": 511.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261112t164200c86s4004-B"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261027t163705c48s4004",
+     "landfill": "River Birch LF",
+     "state": "Louisiana",
+     "owner": "River Birch Llc",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/LA?landfillId=1036",
+     "observed": "2026-10-27",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTYzNzA1YzQ4czQwMDQtQS90YW4yMDI2MTAyN3QxNjM3MDVjNDhzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjcvdGFuMjAyNjEwMjd0MTYzNzA1YzQ4czQwMDQtQi90YW4yMDI2MTAyN3QxNjM3MDVjNDhzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_476,h_480/fl_layer_apply,g_north_west,x_338,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_637,y_279/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_672,y_221/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-90.315225%2C29.903369%2C-90.228537%2C29.950325%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 2893.1,
+     "plumes": [
+      {
+       "id": "tan20261027t163705c48s4004-A",
+       "rate": 2893.1,
+       "uncertainty": 401.7,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t163705c48s4004-A"
+      },
+      {
+       "id": "tan20261027t163705c48s4004-B",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t163705c48s4004-B"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261014t165040c25s4004",
+     "landfill": "Seabreeze Environmental LF",
+     "state": "Texas",
+     "owner": "Waste Connections",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2345",
+     "observed": "2026-10-14",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTQvdGFuMjAyNjEwMTR0MTY1MDQwYzI1czQwMDQtQS90YW4yMDI2MTAxNHQxNjUwNDBjMjVzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_484,h_480/fl_layer_apply,g_north_west,x_334,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTQvdGFuMjAyNjEwMTR0MTY1MDQwYzI1czQwMDQtQy90YW4yMDI2MTAxNHQxNjUwNDBjMjVzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_484,h_480/fl_layer_apply,g_north_west,x_334,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_646,y_331/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_576,y_338/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-95.404837%2C29.070390%2C-95.319592%2C29.116945%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 1384.9,
+     "plumes": [
+      {
+       "id": "tan20261014t165040c25s4004-A",
+       "rate": 1384.9,
+       "uncertainty": 159.7,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261014t165040c25s4004-A"
+      },
+      {
+       "id": "tan20261014t165040c25s4004-C",
+       "rate": 952.7,
+       "uncertainty": 197.0,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261014t165040c25s4004-C"
+      }
+     ]
+    },
+    {
      "scene": "tan20261115t175950c48s4001",
      "landfill": "Middle Point LF",
      "state": "Tennessee",
@@ -187,6 +569,180 @@
        "uncertainty": 137.7,
        "published": "2026-12-15",
        "portal": "https://data.carbonmapper.org/?plume_id=tan20261115t175950c48s4001-B"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261110t185005c86s4004",
+     "landfill": "Altamont LF & Resource Recovery Facility",
+     "state": "California",
+     "owner": "WM",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=122",
+     "observed": "2026-11-10",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTg1MDA1Yzg2czQwMDQtQS90YW4yMDI2MTExMHQxODUwMDVjODZzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_484,h_480/fl_layer_apply,g_north_west,x_334,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTAvdGFuMjAyNjExMTB0MTg1MDA1Yzg2czQwMDQtQy90YW4yMDI2MTExMHQxODUwMDVjODZzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_484,h_480/fl_layer_apply,g_north_west,x_334,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_695,y_203/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_763,y_224/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-121.708839%2C37.720052%2C-121.599925%2C37.773877%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 862.8,
+     "plumes": [
+      {
+       "id": "tan20261110t185005c86s4004-A",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t185005c86s4004-A"
+      },
+      {
+       "id": "tan20261110t185005c86s4004-C",
+       "rate": 862.8,
+       "uncertainty": 167.6,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261110t185005c86s4004-C"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261019t170719c56s4004",
+     "landfill": "McCommas Bluff LF",
+     "state": "Texas",
+     "owner": "City of Dallas, TX",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/TX?landfillId=2323",
+     "observed": "2026-10-19",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTcwNzE5YzU2czQwMDQtRS90YW4yMDI2MTAxOXQxNzA3MTljNTZzNDAwNC1FX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_468,h_472/fl_layer_apply,g_north_west,x_342,y_128/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTcwNzE5YzU2czQwMDQtRi90YW4yMDI2MTAxOXQxNzA3MTljNTZzNDAwNC1GX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_464,h_464/fl_layer_apply,g_north_west,x_342,y_120/l_text:Arial_36_bold_stroke:E,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_673,y_313/l_text:Arial_36_bold_stroke:F,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_588,y_366/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.764259%2C32.663810%2C-96.673451%2C32.711577%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 738.6,
+     "plumes": [
+      {
+       "id": "tan20261019t170719c56s4004-E",
+       "rate": 738.6,
+       "uncertainty": 149.6,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t170719c56s4004-E"
+      },
+      {
+       "id": "tan20261019t170719c56s4004-F",
+       "rate": 699.5,
+       "uncertainty": 143.7,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t170719c56s4004-F"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261019t184134c80s4004",
+     "landfill": "Monterey Peninsula SLF",
+     "state": "California",
+     "owner": "Monterey Regional Waste Management District",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=300",
+     "observed": "2026-10-19",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTg0MTM0YzgwczQwMDQtQS90YW4yMDI2MTAxOXQxODQxMzRjODBzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_484,h_480/fl_layer_apply,g_north_west,x_351,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTg0MTM0YzgwczQwMDQtQi90YW4yMDI2MTAxOXQxODQxMzRjODBzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_471,h_475/fl_layer_apply,g_north_west,x_318,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_568,y_325/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_627,y_319/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-121.808438%2C36.688603%2C-121.715443%2C36.735197%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 403.5,
+     "plumes": [
+      {
+       "id": "tan20261019t184134c80s4004-A",
+       "rate": 403.5,
+       "uncertainty": 124.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t184134c80s4004-A"
+      },
+      {
+       "id": "tan20261019t184134c80s4004-B",
+       "rate": 200.4,
+       "uncertainty": 83.8,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t184134c80s4004-B"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261019t183941c62s4004",
+     "landfill": "Ada County LF",
+     "state": "Idaho",
+     "owner": "County of Ada, ID",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/ID?landfillId=701",
+     "observed": "2026-10-19",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTgzOTQxYzYyczQwMDQtQS90YW4yMDI2MTAxOXQxODM5NDFjNjJzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_451,h_451/fl_layer_apply,g_north_west,x_289,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMTkvdGFuMjAyNjEwMTl0MTgzOTQxYzYyczQwMDQtQi90YW4yMDI2MTAxOXQxODM5NDFjNjJzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_447,h_451/fl_layer_apply,g_north_west,x_415,y_149/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_561,y_292/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_647,y_331/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-116.337285%2C43.685079%2C-116.228704%2C43.734134%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 336.2,
+     "plumes": [
+      {
+       "id": "tan20261019t183941c62s4004-A",
+       "rate": 336.2,
+       "uncertainty": 147.0,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t183941c62s4004-A"
+      },
+      {
+       "id": "tan20261019t183941c62s4004-B",
+       "rate": 173.1,
+       "uncertainty": 76.9,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t183941c62s4004-B"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261026t182733c48s4004",
+     "landfill": "Sycamore SLF",
+     "state": "California",
+     "owner": "Republic Services",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/CA?landfillId=375",
+     "observed": "2026-10-26",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjYvdGFuMjAyNjEwMjZ0MTgyNzMzYzQ4czQwMDQtQi90YW4yMDI2MTAyNnQxODI3MzNjNDhzNDAwNC1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_467,h_467/fl_layer_apply,g_north_west,x_326,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTAvMjYvdGFuMjAyNjEwMjZ0MTgyNzMzYzQ4czQwMDQtQy90YW4yMDI2MTAyNnQxODI3MzNjNDhzNDAwNC1DX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_467,h_467/fl_layer_apply,g_north_west,x_359,y_133/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_544,y_315/l_text:Arial_36_bold_stroke:C,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_594,y_290/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-117.071794%2C32.838441%2C-116.983080%2C32.885015%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 332.3,
+     "plumes": [
+      {
+       "id": "tan20261026t182733c48s4004-B",
+       "rate": 332.3,
+       "uncertainty": 192.2,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261026t182733c48s4004-B"
+      },
+      {
+       "id": "tan20261026t182733c48s4004-C",
+       "rate": 205.9,
+       "uncertainty": 125.1,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261026t182733c48s4004-C"
+      }
+     ]
+    },
+    {
+     "scene": "tan20260307t183143c77s4001",
+     "landfill": "City of Fargo LF",
+     "state": "North Dakota",
+     "owner": "The City of Fargo, ND",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/ND?landfillId=1555",
+     "observed": "2026-03-07",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMDMvMDcvdGFuMjAyNjAzMDd0MTgzMTQzYzc3czQwMDEtQS90YW4yMDI2MDMwN3QxODMxNDNjNzdzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_450,h_446/fl_layer_apply,g_north_west,x_407,y_154/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMDMvMDcvdGFuMjAyNjAzMDd0MTgzMTQzYzc3czQwMDEtQi90YW4yMDI2MDMwN3QxODMxNDNjNzdzNDAwMS1CX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_446,h_446/fl_layer_apply,g_north_west,x_295,y_120/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_648,y_342/l_text:Arial_36_bold_stroke:B,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_536,y_333/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-96.923445%2C46.867449%2C-96.806288%2C46.917487%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 0,
+     "plumes": [
+      {
+       "id": "tan20260307t183143c77s4001-A",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20260307t183143c77s4001-A"
+      },
+      {
+       "id": "tan20260307t183143c77s4001-B",
+       "rate": null,
+       "uncertainty": null,
+       "published": "2026-12-16",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20260307t183143c77s4001-B"
       }
      ]
     }

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 22,
-    "plumes": 58,
-    "states": 8
+    "clusters": 23,
+    "plumes": 60,
+    "states": 9
    },
    "clusters": [
     {
@@ -511,6 +511,35 @@
        "uncertainty": null,
        "published": "2026-12-16",
        "portal": "https://data.carbonmapper.org/?plume_id=tan20261027t163705c48s4004-B"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261118t172923c48s4001",
+     "landfill": "Blue Ridge LF",
+     "state": "Pennsylvania",
+     "owner": "Waste Connections",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/PA?landfillId=1943",
+     "observed": "2026-11-18",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTgvdGFuMjAyNjExMTh0MTcyOTIzYzQ4czQwMDEtQS90YW4yMDI2MTExOHQxNzI5MjNjNDhzNDAwMS1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_484,h_480/fl_layer_apply,g_north_west,x_334,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMTgvdGFuMjAyNjExMTh0MTcyOTIzYzQ4czQwMDEtRC90YW4yMDI2MTExOHQxNzI5MjNjNDhzNDAwMS1EX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_469,h_465/fl_layer_apply,g_north_west,x_338,y_128/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_462,y_438/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_507,y_464/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-77.597012%2C39.949397%2C-77.488947%2C40.001155%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 1704.8,
+     "plumes": [
+      {
+       "id": "tan20261118t172923c48s4001-A",
+       "rate": 1704.8,
+       "uncertainty": 365.4,
+       "published": "2026-12-18",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261118t172923c48s4001-A"
+      },
+      {
+       "id": "tan20261118t172923c48s4001-D",
+       "rate": 290.9,
+       "uncertainty": 65.8,
+       "published": "2026-12-18",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261118t172923c48s4001-D"
       }
      ]
     },

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "months": [
   {
    "month": "2026-12",
    "label": "December 2026",
    "summary": {
-    "clusters": 23,
-    "plumes": 60,
-    "states": 9
+    "clusters": 24,
+    "plumes": 62,
+    "states": 10
    },
    "clusters": [
     {
@@ -656,6 +656,35 @@
        "uncertainty": 143.7,
        "published": "2026-12-16",
        "portal": "https://data.carbonmapper.org/?plume_id=tan20261019t170719c56s4004-F"
+      }
+     ]
+    },
+    {
+     "scene": "tan20261124t155524c48s4004",
+     "landfill": "Forty West SLF",
+     "state": "Maryland",
+     "owner": "Washington County, MD",
+     "wit_url": "https://www.wasteimpacttracker.org/#/state/MD?landfillId=1118",
+     "observed": "2026-11-24",
+     "platform": "Tanager",
+     "image": "https://res.cloudinary.com/o592cgd0/image/fetch/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMjQvdGFuMjAyNjExMjR0MTU1NTI0YzQ4czQwMDQtQS90YW4yMDI2MTEyNHQxNTU1MjRjNDhzNDAwNC1BX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_398,h_395/fl_layer_apply,g_north_west,x_360,y_120/l_fetch:aHR0cHM6Ly9hcGkuY2FyYm9ubWFwcGVyLm9yZy9hcGkvdjEvY2F0YWxvZy9hc3NldC9sM2EtdmlzLWNoNC1tZmEtdjNnLzIwMjYvMTEvMjQvdGFuMjAyNjExMjR0MTU1NTI0YzQ4czQwMDQtRC90YW4yMDI2MTEyNHQxNTU1MjRjNDhzNDAwNC1EX2wzYS12aXMtY2g0LW1mYS12M2dfcGx1bWUucG5n/c_scale,w_395,h_395/fl_layer_apply,g_north_west,x_397,y_205/l_text:Arial_36_bold_stroke:A,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_579,y_261/l_text:Arial_36_bold_stroke:D,co_rgb:FFFFFF,bo_4px_solid_rgb:2A1D3D/fl_layer_apply,g_north_west,x_656,y_304/f_jpg,q_auto:good/https%3A%2F%2Fapi.mapbox.com%2Fstyles%2Fv1%2Fmapbox%2Fsatellite-streets-v12%2Fstatic%2F%5B-77.874054%2C39.632638%2C-77.756611%2C39.689146%5D%2F576x360%402x%3Faccess_token%3Dpk.eyJ1Ijoia2ltbjMiLCJhIjoiY211bzZmc3prMDJkZjM0b2Jjb3NoMHl1aiJ9.jAd3KA1-HUuY4iFzdH0CWA",
+     "image_is_cluster_map": true,
+     "plume_count": 2,
+     "largest_rate": 724.3,
+     "plumes": [
+      {
+       "id": "tan20261124t155524c48s4004-A",
+       "rate": 724.3,
+       "uncertainty": 160.1,
+       "published": "2026-12-24",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261124t155524c48s4004-A"
+      },
+      {
+       "id": "tan20261124t155524c48s4004-D",
+       "rate": 396.0,
+       "uncertainty": 133.3,
+       "published": "2026-12-24",
+       "portal": "https://data.carbonmapper.org/?plume_id=tan20261124t155524c48s4004-D"
       }
      ]
     },
